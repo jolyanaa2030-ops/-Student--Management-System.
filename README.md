@@ -1,2 +1,4 @@
-# -Student--Management-System.
-A simple Student Management System designed to organize, manage, and track student records, courses, and academic information efficiently
+#Student Management System
+A simple system for managing student information and records.
+##Purpose
+This project is created to organize and manage student records.
